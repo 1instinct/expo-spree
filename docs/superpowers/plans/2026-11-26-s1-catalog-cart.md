@@ -11,11 +11,11 @@ variant picking and cart add/update/remove/coupon; the example app does the same
 
 ## S0 — Repo
 
-- [ ] **T1 Tooling.** pnpm workspace (`packages/*`, `apps/*`), Turborepo, Biome, Vitest,
+- [x] **T1 Tooling.** pnpm workspace (`packages/*`, `apps/*`), Turborepo, Biome, Vitest,
       Changesets, TypeScript 5.9 strict. Same presets as spree-admin-native.
-- [ ] **T2 Shared core.** Add `@spree-native/domain` and `@spree-native/spree-sdk` as pnpm git
-      dependencies on spree-admin-native at a pinned commit (`github:1instinct/spree-admin-native#<sha>&path:/packages/…`).
-      Verify both import and typecheck from a scratch test.
+- [x] **T2 Shared core.** spree-admin-native as a submodule at `vendor/spree-admin-native`, its
+      `config`, `domain` and `spree-sdk` packages in this workspace (git dependencies can't resolve
+      their `workspace:*` references). Their tests pass from here.
 - [ ] **T3 CI.** Lint/typecheck/test workflow, plus a contract workflow that checks out
       spree-admin-native and runs its `scripts/spree-up.mjs 4.2|6.0`.
 

@@ -1,0 +1,3 @@
+{
+  "extends": "./vendor/spree-admin-native/packages/config/tsconfig.lib.json"
+}

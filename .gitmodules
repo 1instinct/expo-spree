@@ -1,0 +1,3 @@
+[submodule "vendor/spree-admin-native"]
+	path = vendor/spree-admin-native
+	url = https://github.com/1instinct/spree-admin-native.git

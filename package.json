@@ -2,11 +2,21 @@
   "name": "expo-spree-monorepo",
   "private": true,
   "packageManager": "pnpm@10.20.0",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "build": "turbo run build",
     "lint": "biome check .",
     "typecheck": "turbo run typecheck",
     "test": "turbo run test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.9",
+    "@changesets/cli": "^3.0.3",
+    "turbo": "^2.11.13",
+    "typescript": "~5.9.3",
+    "vitest": "^5.1.2",
+    "@spree-native/config": "workspace:*"
   }
 }
