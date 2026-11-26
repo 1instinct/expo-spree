@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.turbo/
+.expo/
+ios/
+android/
+*.log
+.env
+.env.*
+!.env.example
+contract-results/
+expo-env.d.ts
+.expo-shared/
+dist-web/
