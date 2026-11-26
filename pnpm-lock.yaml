@@ -27,6 +27,22 @@ importers:
         specifier: ^5.1.2
         version: 5.1.2(@types/node@26.6.11)(vite@8.4.0(@types/node@26.6.11)(yaml@2.9.1))
 
+  packages/storefront:
+    dependencies:
+      '@spree-native/domain':
+        specifier: workspace:*
+        version: link:../../vendor/spree-admin-native/packages/domain
+      '@spree-native/spree-sdk':
+        specifier: workspace:*
+        version: link:../../vendor/spree-admin-native/packages/spree-sdk
+      zod:
+        specifier: ^4.6.7
+        version: 4.6.7
+    devDependencies:
+      '@spree-native/config':
+        specifier: workspace:*
+        version: link:../../vendor/spree-admin-native/packages/config
+
   vendor/spree-admin-native/packages/config: {}
 
   vendor/spree-admin-native/packages/domain:
