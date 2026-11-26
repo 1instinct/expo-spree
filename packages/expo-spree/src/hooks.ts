@@ -9,9 +9,9 @@ import {
   type OptionSelection,
   resolveVariant,
   selectOption,
-} from '@expo-spree/storefront';
-import type { Product } from '@spree-native/domain';
-import { addMoney, money, sumMoney } from '@spree-native/domain';
+} from '@instincts/expo-spree-storefront';
+import type { Product } from '@instincts/spree-domain';
+import { addMoney, money, sumMoney } from '@instincts/spree-domain';
 import { useInfiniteQuery, useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { useCallback, useMemo, useState } from 'react';
 import { useSpree } from './provider';

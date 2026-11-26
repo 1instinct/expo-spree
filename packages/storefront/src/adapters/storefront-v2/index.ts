@@ -1,5 +1,5 @@
-import { money, type Page, Product, type Taxon, type Variant } from '@spree-native/domain';
-import { jsonapi, type QueryObject, type Transport } from '@spree-native/spree-sdk';
+import { money, type Page, Product, type Taxon, type Variant } from '@instincts/spree-domain';
+import { jsonapi, type QueryObject, type Transport } from '@instincts/spree-sdk';
 import { Cart } from '../../models';
 import type { CartPort, CatalogPort, ListProductsParams, Storefront } from '../../ports';
 

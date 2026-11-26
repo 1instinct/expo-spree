@@ -2,7 +2,7 @@ packages:
   - packages/*
   - apps/*
   # Shared core from spree-admin-native, pinned by the git submodule (ADR 0002).
-  # Replace with npm dependencies once @spree-native/* is published.
+  # Replace with npm dependencies once @instincts/spree-* is published.
   - vendor/spree-admin-native/packages/config
   - vendor/spree-admin-native/packages/domain
   - vendor/spree-admin-native/packages/spree-sdk

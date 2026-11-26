@@ -1,5 +1,5 @@
-import { createStorefront, type Storefront, type StorefrontConfig } from '@expo-spree/storefront';
-import { shouldRetry } from '@spree-native/spree-sdk';
+import { createStorefront, type Storefront, type StorefrontConfig } from '@instincts/expo-spree-storefront';
+import { shouldRetry } from '@instincts/spree-sdk';
 import { QueryClient, QueryClientProvider, useQuery } from '@tanstack/react-query';
 import { createContext, type ReactNode, useContext, useEffect, useState } from 'react';
 import { type KeyValueStorage, memoryStorage } from './storage';

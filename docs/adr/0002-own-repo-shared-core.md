@@ -9,7 +9,7 @@ admin APIs), so it now has its own repo.
 
 ## Decision
 - expo-spree lives in `1instinct/expo-spree`.
-- It depends on `@spree-native/domain` and `@spree-native/spree-sdk` from spree-admin-native
+- It depends on `@instincts/spree-domain` and `@instincts/spree-sdk` from spree-admin-native
   instead of copying them. Until they are published to npm, spree-admin-native is a git
   submodule at `vendor/spree-admin-native` (pinned commit) and its `config`, `domain` and
   `spree-sdk` packages are members of this pnpm workspace. (pnpm git dependencies can't be used:
@@ -21,4 +21,4 @@ admin APIs), so it now has its own repo.
 ## Consequences
 - Changes to shared models or transport are made upstream first.
 - Publishing the two shared packages to npm unblocks normal semver dependencies (and needs the
-  `@spree-native` and `@expo-spree` npm scopes claimed).
+  `@instincts` and `@instincts` npm scopes claimed).

@@ -78,12 +78,12 @@
     }
   },
   "dependencies": {
-    "@expo-spree/storefront": "workspace:^",
-    "@spree-native/domain": "workspace:^",
-    "@spree-native/spree-sdk": "workspace:^"
+    "@instincts/expo-spree-storefront": "workspace:^",
+    "@instincts/spree-domain": "workspace:^",
+    "@instincts/spree-sdk": "workspace:^"
   },
   "devDependencies": {
-    "@spree-native/config": "workspace:*",
+    "@instincts/spree-config": "workspace:*",
     "@tanstack/react-query": "^5.108.4",
     "@testing-library/react": "^16.3.3",
     "@types/node": "^26.6.11",

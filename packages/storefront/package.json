@@ -1,5 +1,5 @@
 {
-  "name": "@expo-spree/storefront",
+  "name": "@instincts/expo-spree-storefront",
   "version": "0.1.0",
   "description": "Framework-free Spree storefront client (Spree 4.2 → 6.x): catalog, variant picker, cart, checkout, account",
   "keywords": [
@@ -57,12 +57,12 @@
     "contract": "vitest run --config vitest.contract.config.ts"
   },
   "dependencies": {
-    "@spree-native/domain": "workspace:^",
-    "@spree-native/spree-sdk": "workspace:^",
+    "@instincts/spree-domain": "workspace:^",
+    "@instincts/spree-sdk": "workspace:^",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@spree-native/config": "workspace:*",
+    "@instincts/spree-config": "workspace:*",
     "@types/node": "^26.6.11"
   }
 }

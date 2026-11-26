@@ -1,4 +1,4 @@
-import type { Page, Product, Taxon } from '@spree-native/domain';
+import type { Page, Product, Taxon } from '@instincts/spree-domain';
 import type { Cart, CartRef } from './models';
 
 export type StorefrontFamily = 'storefront-v2' | 'store-v3';

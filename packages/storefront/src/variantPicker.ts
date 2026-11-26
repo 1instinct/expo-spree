@@ -1,4 +1,4 @@
-import type { OptionType, Variant } from '@spree-native/domain';
+import type { OptionType, Variant } from '@instincts/spree-domain';
 
 /**
  * Variant picker logic, ported from BeeperNative `src/api/spree/productVariants.ts` onto the

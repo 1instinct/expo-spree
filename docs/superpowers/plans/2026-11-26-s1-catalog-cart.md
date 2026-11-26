@@ -22,7 +22,7 @@ variant picking and cart add/update/remove/coupon; the example app does the same
 ## S1 — Catalog and cart
 
 - [x] **T4 Domain additions upstream.** In spree-admin-native, add `Taxon`, `OptionType`,
-      `OptionValue`, `Image` to `@spree-native/domain`; extend `Variant` with option values.
+      `OptionValue`, `Image` to `@instincts/spree-domain`; extend `Variant` with option values.
       (Storefront needs them; the admin will too.) Bump the git pin.
 - [x] **T5 Recordings.** Record Storefront v2 (4.2) and Store v3 (6.0) responses for product
       list, product detail with variants, taxon, cart create/show/add/update/remove/coupon into

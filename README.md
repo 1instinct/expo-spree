@@ -38,21 +38,21 @@ Apple Pay / Google Pay through Stripe, and App Store rules for digital goods.
 
 ## Packages
 
-| Package                       | What                                                               |
-| ----------------------------- | ------------------------------------------------------------------ |
-| `expo-spree`                  | Provider and hooks                                                 |
-| `@expo-spree/storefront`      | Framework-free client with `storefront-v2` and `store-v3` adapters |
-| `@expo-spree/payments-stripe` | Planned: Stripe PaymentSheet, Apple Pay, Google Pay                |
-| `apps/example`                | Example Expo storefront                                            |
+| Package                                 | What                                                               |
+| --------------------------------------- | ------------------------------------------------------------------ |
+| `expo-spree`                            | Provider and hooks                                                 |
+| `@instincts/expo-spree-storefront`      | Framework-free client with `storefront-v2` and `store-v3` adapters |
+| `@instincts/expo-spree-payments-stripe` | Planned: Stripe PaymentSheet, Apple Pay, Google Pay                |
+| `apps/example`                          | Example Expo storefront                                            |
 
 Shared models and the HTTP layer come from
 [spree-admin-native](https://github.com/1instinct/spree-admin-native)
-(`@spree-native/domain`, `@spree-native/spree-sdk`), the open-source Spree admin app.
+(`@instincts/spree-domain`, `@instincts/spree-sdk`), the open-source Spree admin app.
 
 ## Releasing
 
 Run **Release to npm** (`.github/workflows/release.yml`) from the Actions tab, after
-spree-admin-native has published the `@spree-native/*` versions in `vendor/`. It needs the
+spree-admin-native has published the `@instincts/spree-*` versions in `vendor/`. It needs the
 `NPM_TOKEN` secret and skips versions already on npm.
 
 ## Contributing

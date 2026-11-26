@@ -4,6 +4,6 @@ module.exports = {
   setupFiles: ['<rootDir>/jest.setup.js'],
   moduleNameMapper: { '^@/(.*)$': '<rootDir>/src/$1' },
   transformIgnorePatterns: [
-    'node_modules/(?!(?:.pnpm/)?((jest-)?react-native|@react-native(-community)?|expo(nent)?|@expo(nent)?/.*|expo-spree|@expo-spree/.*|@spree-native/.*|@tanstack/.*|zod))',
+    'node_modules/(?!(?:.pnpm/)?((jest-)?react-native|@react-native(-community)?|expo(nent)?|@expo(nent)?/.*|expo-spree|@instincts/expo-spree-.*|@instincts/spree-.*|@tanstack/.*|zod))',
   ],
 };

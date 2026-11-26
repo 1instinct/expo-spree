@@ -4,7 +4,7 @@
 - **Date:** 2026-11-26
 - **Repo:** [`1instinct/expo-spree`](https://github.com/1instinct/expo-spree) (MIT)
 - **Sister project:** [`1instinct/spree-admin-native`](https://github.com/1instinct/spree-admin-native),
-  which owns the shared `@spree-native/domain` and `@spree-native/spree-sdk` packages and the
+  which owns the shared `@instincts/spree-domain` and `@instincts/spree-sdk` packages and the
   Dockerised Spree matrix.
 
 ## 1. Why
@@ -47,13 +47,13 @@ your Expo app
         useProducts · useProduct · useVariantPicker · useTaxon · useSearch
         useCart · useCheckout · useAuth · useAccount · useOrders · useOrder
    expo-spree                    React provider + TanStack Query hooks, Expo config plugin
-   @expo-spree/storefront        framework-free client: catalog, cart, checkout, account
+   @instincts/expo-spree-storefront        framework-free client: catalog, cart, checkout, account
         ├─ adapter storefront-v2   Spree 4.2 → 5.x
         └─ adapter store-v3        Spree 5.4 → 6.x
-   @expo-spree/payments-stripe   PaymentSheet, Apple Pay / Google Pay via @stripe/stripe-react-native
+   @instincts/expo-spree-payments-stripe   PaymentSheet, Apple Pay / Google Pay via @stripe/stripe-react-native
    ── from spree-admin-native ──
-   @spree-native/spree-sdk       transport, error kinds, retry, query encoding, probe
-   @spree-native/domain          Money, Product, Variant, Address, Order (version-neutral)
+   @instincts/spree-sdk       transport, error kinds, retry, query encoding, probe
+   @instincts/spree-domain          Money, Product, Variant, Address, Order (version-neutral)
 ```
 
 **No tRPC.** A library other people drop into their apps should be a plain client plus hooks;
@@ -73,7 +73,7 @@ ADR 0009 there). Until those packages are on npm, they come in as pnpm git depen
 | Checkout | State machine over address → delivery → payment → confirm, shipping-rate estimate, payment plug-ins, completion | `checkout.ts`, `useCheckout` |
 | Account | Sign up, sign in, password reset, profile, addresses, saved cards, order history | `account.ts`, `auth.ts` |
 | Purchase guards | Rules that stop items being bought in-app (e.g. digital goods App Store rules require through IAP) with a clear message | `digitalGuard.ts` |
-| Resilience | Error kinds, retry with `Retry-After`, online/focus managers, persisted cache with a size cap | `api/http/*` (now in `@spree-native/spree-sdk`) |
+| Resilience | Error kinds, retry with `Retry-After`, online/focus managers, persisted cache with a size cap | `api/http/*` (now in `@instincts/spree-sdk`) |
 | Storage | Tokens in `expo-secure-store`; cart token survives restarts | `token` atom |
 | Deep links | Config plugin for universal links to `/products/:slug` and order status | — |
 
@@ -81,7 +81,7 @@ ADR 0009 there). Until those packages are on npm, they come in as pnpm git depen
 
 - **Headless first.** Hooks and pure helpers. An optional, themeable UI kit
   (`expo-spree/ui`: ProductCard, VariantPicker, CartLine, CheckoutSheet) comes later and uses
-  `@spree-native/ui` tokens.
+  `@instincts/spree-ui` tokens.
 - **Capabilities, not versions.** Coupons, gift cards, markets and price lists appear when the
   store supports them.
 - **Bring your own state.** Hooks are TanStack Query; no global store library is required.
@@ -93,7 +93,7 @@ ADR 0009 there). Until those packages are on npm, they come in as pnpm git depen
 | Phase | Scope |
 | --- | --- |
 | S0 | Repo, tooling, git dependency on the shared packages, Docker matrix reuse in CI |
-| S1 | `@expo-spree/storefront` catalog + cart on both adapters; `expo-spree` provider and catalog/cart hooks; `apps/example` |
+| S1 | `@instincts/expo-spree-storefront` catalog + cart on both adapters; `expo-spree` provider and catalog/cart hooks; `apps/example` |
 | S2 | Checkout state machine, `payments-stripe`, purchase guards |
 | S3 | Account, addresses, orders, password reset |
 | S4 | BeeperNative migrates `src/api/spree` + cart atoms to `expo-spree` (proof in production) |

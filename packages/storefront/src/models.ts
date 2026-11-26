@@ -1,4 +1,4 @@
-import { Money } from '@spree-native/domain';
+import { Money } from '@instincts/spree-domain';
 import { z } from 'zod';
 
 export const CartLine = z.object({

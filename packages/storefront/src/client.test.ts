@@ -1,4 +1,4 @@
-import type { FetchLike } from '@spree-native/spree-sdk';
+import type { FetchLike } from '@instincts/spree-sdk';
 import { describe, expect, it } from 'vitest';
 import { createStorefront } from './client';
 

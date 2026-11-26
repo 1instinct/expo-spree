@@ -1,4 +1,4 @@
-import { formatMoney } from '@spree-native/domain';
+import { formatMoney } from '@instincts/spree-domain';
 import { useCart } from 'expo-spree';
 import { useState } from 'react';
 import { ActivityIndicator, FlatList, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';

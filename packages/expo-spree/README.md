@@ -40,6 +40,6 @@ function Shop() {
   (localStorage on web); without `storage` they live in memory only.
 - Bring your own `QueryClient` with the `queryClient` prop, or expo-spree makes one.
 
-The framework-free client is [`@expo-spree/storefront`](https://www.npmjs.com/package/@expo-spree/storefront),
+The framework-free client is [`@instincts/expo-spree-storefront`](https://www.npmjs.com/package/@instincts/expo-spree-storefront),
 re-exported from this package. Source, example app and docs:
 [github.com/1instinct/expo-spree](https://github.com/1instinct/expo-spree). MIT.

@@ -1,4 +1,4 @@
-import type { OptionType, Variant } from '@spree-native/domain';
+import type { OptionType, Variant } from '@instincts/spree-domain';
 import { describe, expect, it } from 'vitest';
 import {
   buildOptionGroups,

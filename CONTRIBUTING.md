@@ -3,7 +3,7 @@
 ## Ground rules
 
 - **Capabilities, not versions.** Never branch on a Spree version in hooks; ask the adapter.
-- **Spree payloads stay in adapters.** Hooks and apps see `@spree-native/domain` types only.
+- **Spree payloads stay in adapters.** Hooks and apps see `@instincts/spree-domain` types only.
 - **Tests first.** New adapter behaviour needs a recorded fixture and a contract test against the
   Docker Spree matrix from spree-admin-native (`node scripts/spree-up.mjs` there).
 - **Shared code goes upstream.** Changes to money, models, transport or errors belong in

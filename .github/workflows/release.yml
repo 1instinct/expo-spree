@@ -1,7 +1,7 @@
 name: Release to npm
 # Publishes every package under packages/ whose version is not on npm yet. The vendored
-# @spree-native/* packages are never published from here (they're released by spree-admin-native).
-# Needs the NPM_TOKEN repository secret (npm granular token with publish rights on @expo-spree and expo-spree).
+# @instincts/spree-* packages are never published from here (they're released by spree-admin-native).
+# Needs the NPM_TOKEN repository secret (npm granular token with publish rights on @instincts and expo-spree).
 on:
   workflow_dispatch:
     inputs:
@@ -27,12 +27,12 @@ jobs:
           cache: pnpm
           registry-url: https://registry.npmjs.org
       - run: pnpm install --frozen-lockfile
-      - name: The @spree-native versions expo-spree depends on must be on npm
+      - name: The shared @instincts/spree-* versions must be on npm
         if: ${{ !inputs.dry_run }}
         run: |
           for p in domain spree-sdk; do
-            v=$(node -p "require('./vendor/spree-admin-native/packages/$p/package.json').version")
-            npm view "@spree-native/$p@$v" version > /dev/null || { echo "::error::@spree-native/$p@$v is not on npm; release spree-admin-native first"; exit 1; }
+            id=$(node -p "const j=require('./vendor/spree-admin-native/packages/$p/package.json'); j.name+'@'+j.version")
+            npm view "$id" version > /dev/null || { echo "::error::$id is not on npm; release spree-admin-native first"; exit 1; }
           done
       - run: pnpm --filter "./packages/**" build
       - run: pnpm lint

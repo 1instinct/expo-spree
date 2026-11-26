@@ -1,4 +1,4 @@
-import { formatMoney } from '@spree-native/domain';
+import { formatMoney } from '@instincts/spree-domain';
 import { Image } from 'expo-image';
 import { router, Stack, useLocalSearchParams } from 'expo-router';
 import { useCart, useProduct, useVariantPicker } from 'expo-spree';

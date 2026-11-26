@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { jsonapi } from '@spree-native/spree-sdk';
+import { jsonapi } from '@instincts/spree-sdk';
 import { describe, expect, it } from 'vitest';
 import { mapV3Cart, mapV3Product, mapV3Taxon } from './adapters/store-v3';
 import { mapV2Cart, mapV2Product, mapV2Taxon } from './adapters/storefront-v2';

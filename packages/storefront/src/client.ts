@@ -4,7 +4,7 @@ import {
   isSpreeError,
   SpreeError,
   type TransportOptions,
-} from '@spree-native/spree-sdk';
+} from '@instincts/spree-sdk';
 import { storeV3 } from './adapters/store-v3';
 import { storefrontV2 } from './adapters/storefront-v2';
 import type { Storefront } from './ports';
