@@ -1,0 +1,45 @@
+name: Release to npm
+# Publishes every package under packages/ whose version is not on npm yet. The vendored
+# @spree-native/* packages are never published from here (they're released by spree-admin-native).
+# Needs the NPM_TOKEN repository secret (npm granular token with publish rights on @expo-spree and expo-spree).
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Pack and check only, publish nothing
+        type: boolean
+        default: true
+permissions:
+  contents: read
+  id-token: write # npm provenance
+concurrency: release
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+          registry-url: https://registry.npmjs.org
+      - run: pnpm install --frozen-lockfile
+      - name: The @spree-native versions expo-spree depends on must be on npm
+        if: ${{ !inputs.dry_run }}
+        run: |
+          for p in domain spree-sdk; do
+            v=$(node -p "require('./vendor/spree-admin-native/packages/$p/package.json').version")
+            npm view "@spree-native/$p@$v" version > /dev/null || { echo "::error::@spree-native/$p@$v is not on npm; release spree-admin-native first"; exit 1; }
+          done
+      - run: pnpm --filter "./packages/**" build
+      - run: pnpm lint
+      - run: pnpm typecheck
+      - run: pnpm test
+      - name: Publish
+        run: pnpm -r --filter "./packages/**" publish --access public --no-git-checks ${{ inputs.dry_run && '--dry-run' || '' }}
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+          NPM_CONFIG_PROVENANCE: "true"

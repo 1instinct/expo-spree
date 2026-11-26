@@ -1,21 +1,64 @@
 {
   "name": "@expo-spree/storefront",
-  "version": "0.0.0",
-  "description": "Framework-free Spree storefront client (Spree 4.2 \u2192 6.x): catalog, variant picker, cart, checkout, account",
+  "version": "0.1.0",
+  "description": "Framework-free Spree storefront client (Spree 4.2 → 6.x): catalog, variant picker, cart, checkout, account",
+  "keywords": [
+    "spree",
+    "spree-commerce",
+    "storefront",
+    "ecommerce",
+    "cart",
+    "headless"
+  ],
   "license": "MIT",
+  "homepage": "https://github.com/1instinct/expo-spree#readme",
+  "bugs": {
+    "url": "https://github.com/1instinct/expo-spree/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1instinct/expo-spree.git",
+    "directory": "packages/storefront"
+  },
   "type": "module",
   "sideEffects": false,
   "exports": {
     ".": "./src/index.ts"
   },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public",
+    "main": "./dist/index.cjs",
+    "module": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+      ".": {
+        "import": {
+          "types": "./dist/index.d.ts",
+          "default": "./dist/index.js"
+        },
+        "require": {
+          "types": "./dist/index.d.cts",
+          "default": "./dist/index.cjs"
+        }
+      }
+    }
+  },
   "scripts": {
+    "build": "tsup",
     "test": "vitest run",
     "typecheck": "tsc -p .",
     "contract": "vitest run --config vitest.contract.config.ts"
   },
   "dependencies": {
-    "@spree-native/domain": "workspace:*",
-    "@spree-native/spree-sdk": "workspace:*",
+    "@spree-native/domain": "workspace:^",
+    "@spree-native/spree-sdk": "workspace:^",
     "zod": "^4.6.7"
   },
   "devDependencies": {

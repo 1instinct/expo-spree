@@ -1,14 +1,7 @@
 {
   "name": "expo-spree",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Add a Spree Commerce shop to any Expo app: catalog, variant picker and cart hooks for Spree 4.2 → 6.x",
-  "license": "MIT",
-  "type": "module",
-  "sideEffects": false,
-  "exports": {
-    ".": "./src/index.ts",
-    "./secure-store": "./src/secureStore.ts"
-  },
   "keywords": [
     "spree",
     "expo",
@@ -17,11 +10,59 @@
     "storefront",
     "hooks"
   ],
+  "license": "MIT",
+  "homepage": "https://github.com/1instinct/expo-spree#readme",
+  "bugs": {
+    "url": "https://github.com/1instinct/expo-spree/issues"
+  },
   "repository": {
     "type": "git",
-    "url": "https://github.com/1instinct/expo-spree"
+    "url": "git+https://github.com/1instinct/expo-spree.git",
+    "directory": "packages/expo-spree"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./secure-store": "./src/secureStore.ts"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public",
+    "main": "./dist/index.cjs",
+    "module": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+      ".": {
+        "import": {
+          "types": "./dist/index.d.ts",
+          "default": "./dist/index.js"
+        },
+        "require": {
+          "types": "./dist/index.d.cts",
+          "default": "./dist/index.cjs"
+        }
+      },
+      "./secure-store": {
+        "import": {
+          "types": "./dist/secureStore.d.ts",
+          "default": "./dist/secureStore.js"
+        },
+        "require": {
+          "types": "./dist/secureStore.d.cts",
+          "default": "./dist/secureStore.cjs"
+        }
+      }
+    }
   },
   "scripts": {
+    "build": "tsup",
     "test": "vitest run",
     "typecheck": "tsc -p ."
   },
@@ -37,9 +78,9 @@
     }
   },
   "dependencies": {
-    "@expo-spree/storefront": "workspace:*",
-    "@spree-native/domain": "workspace:*",
-    "@spree-native/spree-sdk": "workspace:*"
+    "@expo-spree/storefront": "workspace:^",
+    "@spree-native/domain": "workspace:^",
+    "@spree-native/spree-sdk": "workspace:^"
   },
   "devDependencies": {
     "@spree-native/config": "workspace:*",
