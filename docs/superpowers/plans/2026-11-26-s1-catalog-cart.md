@@ -16,29 +16,42 @@ variant picking and cart add/update/remove/coupon; the example app does the same
 - [x] **T2 Shared core.** spree-admin-native as a submodule at `vendor/spree-admin-native`, its
       `config`, `domain` and `spree-sdk` packages in this workspace (git dependencies can't resolve
       their `workspace:*` references). Their tests pass from here.
-- [ ] **T3 CI.** Lint/typecheck/test workflow, plus a contract workflow that checks out
+- [x] **T3 CI.** Lint/typecheck/test workflow, plus a contract workflow that checks out
       spree-admin-native and runs its `scripts/spree-up.mjs 4.2|6.0`.
 
 ## S1 — Catalog and cart
 
-- [ ] **T4 Domain additions upstream.** In spree-admin-native, add `Taxon`, `OptionType`,
+- [x] **T4 Domain additions upstream.** In spree-admin-native, add `Taxon`, `OptionType`,
       `OptionValue`, `Image` to `@spree-native/domain`; extend `Variant` with option values.
       (Storefront needs them; the admin will too.) Bump the git pin.
-- [ ] **T5 Recordings.** Record Storefront v2 (4.2) and Store v3 (6.0) responses for product
+- [x] **T5 Recordings.** Record Storefront v2 (4.2) and Store v3 (6.0) responses for product
       list, product detail with variants, taxon, cart create/show/add/update/remove/coupon into
       `packages/storefront/test/recordings/<version>/`.
-- [ ] **T6 Spike: Store v3 cart and customer tokens.** Find how 6.0 identifies a guest cart and
+- [x] **T6 Spike: Store v3 cart and customer tokens.** Find how 6.0 identifies a guest cart and
       signs a customer in; record the answer in an ADR.
-- [ ] **T7 `storefront-v2` catalog adapter** (JSON:API, `include=variants,option_types,images`),
+- [x] **T7 `storefront-v2` catalog adapter** (JSON:API, `include=variants,option_types,images`),
       tested on recordings.
-- [ ] **T8 `store-v3` catalog adapter** (publishable key header), tested on recordings.
-- [ ] **T9 Variant picker logic.** Port BeeperNative `productVariants.ts` (option groups, chip
+- [x] **T8 `store-v3` catalog adapter** (publishable key header), tested on recordings.
+- [x] **T9 Variant picker logic.** Port BeeperNative `productVariants.ts` (option groups, chip
       states, resolve, default pick) onto domain types, with its tests.
-- [ ] **T10 Cart port** on both adapters: create, get, add, update quantity, remove, apply/remove
+- [x] **T10 Cart port** on both adapters: create, get, add, update quantity, remove, apply/remove
       coupon, unavailable-line errors (`CartItemUnavailableError` from BeeperNative).
-- [ ] **T11 Contract suite** for catalog and cart on 4.2 and 6.0.
-- [ ] **T12 `expo-spree` provider and hooks:** `SpreeProvider`, `useProducts`, `useProduct`,
+- [x] **T11 Contract suite** for catalog and cart on 4.2 and 6.0.
+- [x] **T12 `expo-spree` provider and hooks:** `SpreeProvider`, `useProducts`, `useProduct`,
       `useVariantPicker`, `useCart` with optimistic quantity changes, cart token in
       `expo-secure-store`.
-- [ ] **T13 `apps/example`** (Expo SDK 58): product grid, product page with variant picker, cart.
+- [x] **T13 `apps/example`** (Expo SDK 58): product grid, product page with variant picker, cart.
       RNTL tests with mocked fetch, like spree-admin-native's Connect test.
+
+## Result (2026-11-26)
+
+- Storefront contract tests green live on Spree 4.2 (Storefront v2) and 6.0 (Store API v3):
+  catalog, categories, variant picking, guest cart add / quantity / bad coupon / remove.
+- Spike (T6): Store API v3 guest carts use the cart `token` in `X-Spree-Token`; customers sign in
+  at `/api/v3/store/auth/login` (JWT), to be used in S3.
+- Found and handled: Spree 4.2 returns the removed line after a removal (adapter re-reads the
+  cart); Spree 4.x colour values are hex presentations (shown as swatch + name); Spree 6 errors
+  are `{ error: { code, message } }` (fixed upstream in spree-sdk); `expo-secure-store` has no
+  web implementation (falls back to localStorage on web).
+- Example app ran in a browser against the live 4.2 store: browse, pick, add, cart.
+- Not yet: CI contract workflow (T3), Store API v3 auth, checkout (S2).

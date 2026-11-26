@@ -13,6 +13,7 @@ const PRODUCT_INCLUDE =
   'variants,variants.option_values,variants.images,option_types,images,default_variant,default_variant.images';
 const CART_INCLUDE = 'line_items,variants,variants.images';
 const HEX = /^#[0-9a-f]{3,8}$/i;
+const humanize = (s: string) => s.replace(/[_-]+/g, ' ').replace(/^\w/, (c) => c.toUpperCase());
 
 function imageUrl(img: Resource | null, baseUrl: string): string | null {
   if (!img) return null;
@@ -46,14 +47,17 @@ function mapVariant(
     totalOnHand: null,
     imageUrl: images[0]?.url ?? null,
     optionValues: g.many(v, 'option_values').map((ov) => {
-      const presentation = str(ov, 'presentation') ?? str(ov, 'name') ?? '';
+      const name = str(ov, 'name') ?? '';
+      const raw = str(ov, 'presentation') ?? name;
+      // Spree 4.x stores colour swatches as a hex presentation ("#0000FF"); show the name instead.
+      const isHex = HEX.test(raw);
       return {
         id: ov.id,
         optionTypeId: g.oneId(ov, 'option_type') ?? '',
-        name: str(ov, 'name') ?? '',
-        presentation,
+        name,
+        presentation: isHex ? humanize(name) : raw,
         position: num(ov, 'position') ?? 0,
-        color: HEX.test(presentation) ? presentation : null,
+        color: isHex ? raw : null,
       };
     }),
     images,

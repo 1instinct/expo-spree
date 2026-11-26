@@ -18,5 +18,11 @@
     "typescript": "~5.9.3",
     "vitest": "^5.1.2",
     "@spree-native/config": "workspace:*"
+  },
+  "pnpm": {
+    "overrides": {
+      "react": "19.3.0",
+      "react-dom": "19.3.0"
+    }
   }
 }

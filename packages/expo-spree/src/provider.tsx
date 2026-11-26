@@ -1,7 +1,7 @@
 import { createStorefront, type Storefront, type StorefrontConfig } from '@expo-spree/storefront';
 import { shouldRetry } from '@spree-native/spree-sdk';
 import { QueryClient, QueryClientProvider, useQuery } from '@tanstack/react-query';
-import { createContext, type ReactNode, useContext, useState } from 'react';
+import { createContext, type ReactNode, useContext, useEffect, useState } from 'react';
 import { type KeyValueStorage, memoryStorage } from './storage';
 
 interface SpreeContextValue {
@@ -28,6 +28,8 @@ export function SpreeProvider({ config, storage, queryClient, children }: SpreeP
     () => new QueryClient({ defaultOptions: { queries: { staleTime: 60_000, retry: shouldRetry } } }),
   );
   const [fallbackStorage] = useState(memoryStorage);
+  // Drop our own cache (and its timers) on unmount; an app-supplied client is the app's to manage.
+  useEffect(() => () => ownClient.clear(), [ownClient]);
   return (
     <QueryClientProvider client={queryClient ?? ownClient}>
       <Connector config={config} storage={storage ?? fallbackStorage}>

@@ -19,6 +19,10 @@ describe('Spree 4.2 Storefront v2 recordings', () => {
     expect(groups.length).toBe(p.optionTypes.length);
     const picked = resolveVariant(p.variants, groups, defaultSelection(p.variants, groups));
     expect(picked?.price?.currency).toBe('USD');
+    // Hex presentations become swatches with readable names.
+    const color = groups.find((g) => g.name === 'color')?.values[0];
+    expect(color?.color).toMatch(/^#/);
+    expect(color?.presentation).not.toMatch(/^#/);
   });
 
   it('maps every product in a list and taxons', () => {
