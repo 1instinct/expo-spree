@@ -22,7 +22,9 @@ export type ChipState = 'available' | 'unavailableWithSelection' | 'unavailable'
 export const isPurchasable = (v: Pick<Variant, 'purchasable' | 'totalOnHand'>): boolean =>
   v.purchasable ?? (v.totalOnHand === null || v.totalOnHand > 0);
 
-const inStock = (v: Pick<Variant, 'totalOnHand'>) => v.totalOnHand === null || v.totalOnHand > 0;
+/** Stock on hand, never contradicting an explicit "not purchasable" from the store. */
+const inStock = (v: Pick<Variant, 'purchasable' | 'totalOnHand'>) =>
+  v.purchasable !== false && (v.totalOnHand === null || v.totalOnHand > 0);
 
 /**
  * One group per option type the non-master variants actually use, ordered by position; values

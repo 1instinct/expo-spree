@@ -1,0 +1,53 @@
+{
+  "name": "expo-spree",
+  "version": "0.0.0",
+  "description": "Add a Spree Commerce shop to any Expo app: catalog, variant picker and cart hooks for Spree 4.2 → 6.x",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./secure-store": "./src/secureStore.ts"
+  },
+  "keywords": [
+    "spree",
+    "expo",
+    "react-native",
+    "ecommerce",
+    "storefront",
+    "hooks"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/1instinct/expo-spree"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p ."
+  },
+  "peerDependencies": {
+    "@tanstack/react-query": ">=5.62",
+    "react": ">=19"
+  },
+  "peerDependenciesMeta": {
+    "expo-secure-store": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@expo-spree/storefront": "workspace:*",
+    "@spree-native/domain": "workspace:*",
+    "@spree-native/spree-sdk": "workspace:*"
+  },
+  "devDependencies": {
+    "@spree-native/config": "workspace:*",
+    "@tanstack/react-query": "^5.108.4",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "expo-secure-store": "^58.0.3",
+    "jsdom": "^31.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

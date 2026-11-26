@@ -1,0 +1,812 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "type": "product",
+      "attributes": {
+        "name": "Denim Shirt",
+        "description": "Provident eos velit enim modi ipsa laborum. Doloribus officiis placeat rerum quam dolorem. Dignissimos accusantium recusandae a molestias molestiae ducimus suscipit enim.",
+        "available_on": "2026-11-26T13:57:49.632Z",
+        "slug": "denim-shirt",
+        "meta_description": null,
+        "meta_keywords": null,
+        "updated_at": "2026-11-26T13:58:30.223Z",
+        "purchasable": true,
+        "in_stock": true,
+        "backorderable": true,
+        "available": true,
+        "currency": "USD",
+        "price": "25.99",
+        "display_price": "$25.99",
+        "compare_at_price": null,
+        "display_compare_at_price": null
+      },
+      "relationships": {
+        "variants": {
+          "data": [
+            {
+              "id": "117",
+              "type": "variant"
+            }
+          ]
+        },
+        "option_types": {
+          "data": [
+            {
+              "id": "1",
+              "type": "option_type"
+            },
+            {
+              "id": "3",
+              "type": "option_type"
+            }
+          ]
+        },
+        "product_properties": {
+          "data": [
+            {
+              "id": "777",
+              "type": "product_property"
+            },
+            {
+              "id": "778",
+              "type": "product_property"
+            },
+            {
+              "id": "779",
+              "type": "product_property"
+            },
+            {
+              "id": "780",
+              "type": "product_property"
+            },
+            {
+              "id": "781",
+              "type": "product_property"
+            },
+            {
+              "id": "782",
+              "type": "product_property"
+            },
+            {
+              "id": "783",
+              "type": "product_property"
+            },
+            {
+              "id": "784",
+              "type": "product_property"
+            }
+          ]
+        },
+        "taxons": {
+          "data": [
+            {
+              "id": "2",
+              "type": "taxon"
+            },
+            {
+              "id": "5",
+              "type": "taxon"
+            },
+            {
+              "id": "19",
+              "type": "taxon"
+            }
+          ]
+        },
+        "images": {
+          "data": []
+        },
+        "default_variant": {
+          "data": {
+            "id": "117",
+            "type": "variant"
+          }
+        }
+      }
+    },
+    {
+      "id": "2",
+      "type": "product",
+      "attributes": {
+        "name": "Checked Shirt",
+        "description": "Animi quidem aliquid minima ratione magnam asperiores. Explicabo accusantium illum aliquid corrupti ducimus minus rerum. Distinctio necessitatibus laborum possimus quia veniam unde.",
+        "available_on": "2026-11-26T13:57:49.792Z",
+        "slug": "checked-shirt",
+        "meta_description": null,
+        "meta_keywords": null,
+        "updated_at": "2026-11-26T13:59:10.298Z",
+        "purchasable": true,
+        "in_stock": true,
+        "backorderable": true,
+        "available": true,
+        "currency": "USD",
+        "price": "43.99",
+        "display_price": "$43.99",
+        "compare_at_price": null,
+        "display_compare_at_price": null
+      },
+      "relationships": {
+        "variants": {
+          "data": [
+            {
+              "id": "118",
+              "type": "variant"
+            }
+          ]
+        },
+        "option_types": {
+          "data": [
+            {
+              "id": "1",
+              "type": "option_type"
+            },
+            {
+              "id": "3",
+              "type": "option_type"
+            }
+          ]
+        },
+        "product_properties": {
+          "data": [
+            {
+              "id": "137",
+              "type": "product_property"
+            },
+            {
+              "id": "138",
+              "type": "product_property"
+            },
+            {
+              "id": "139",
+              "type": "product_property"
+            },
+            {
+              "id": "140",
+              "type": "product_property"
+            },
+            {
+              "id": "141",
+              "type": "product_property"
+            },
+            {
+              "id": "142",
+              "type": "product_property"
+            },
+            {
+              "id": "143",
+              "type": "product_property"
+            },
+            {
+              "id": "144",
+              "type": "product_property"
+            }
+          ]
+        },
+        "taxons": {
+          "data": [
+            {
+              "id": "2",
+              "type": "taxon"
+            },
+            {
+              "id": "5",
+              "type": "taxon"
+            },
+            {
+              "id": "20",
+              "type": "taxon"
+            },
+            {
+              "id": "22",
+              "type": "taxon"
+            }
+          ]
+        },
+        "images": {
+          "data": []
+        },
+        "default_variant": {
+          "data": {
+            "id": "118",
+            "type": "variant"
+          }
+        }
+      }
+    },
+    {
+      "id": "3",
+      "type": "product",
+      "attributes": {
+        "name": "Covered Placket Shirt",
+        "description": "Optio aliquam dicta tenetur veniam assumenda officia. Libero debitis quas dicta nemo sed molestiae explicabo. Dolor nostrum magni sapiente enim ut autem ducimus.",
+        "available_on": "2026-11-26T13:57:49.864Z",
+        "slug": "covered-placket-shirt",
+        "meta_description": null,
+        "meta_keywords": null,
+        "updated_at": "2026-11-26T13:59:09.190Z",
+        "purchasable": true,
+        "in_stock": true,
+        "backorderable": true,
+        "available": true,
+        "currency": "USD",
+        "price": "51.99",
+        "display_price": "$51.99",
+        "compare_at_price": null,
+        "display_compare_at_price": null
+      },
+      "relationships": {
+        "variants": {
+          "data": [
+            {
+              "id": "119",
+              "type": "variant"
+            }
+          ]
+        },
+        "option_types": {
+          "data": [
+            {
+              "id": "1",
+              "type": "option_type"
+            },
+            {
+              "id": "3",
+              "type": "option_type"
+            }
+          ]
+        },
+        "product_properties": {
+          "data": [
+            {
+              "id": "145",
+              "type": "product_property"
+            },
+            {
+              "id": "146",
+              "type": "product_property"
+            },
+            {
+              "id": "147",
+              "type": "product_property"
+            },
+            {
+              "id": "148",
+              "type": "product_property"
+            },
+            {
+              "id": "149",
+              "type": "product_property"
+            },
+            {
+              "id": "150",
+              "type": "product_property"
+            },
+            {
+              "id": "151",
+              "type": "product_property"
+            },
+            {
+              "id": "152",
+              "type": "product_property"
+            }
+          ]
+        },
+        "taxons": {
+          "data": [
+            {
+              "id": "2",
+              "type": "taxon"
+            },
+            {
+              "id": "5",
+              "type": "taxon"
+            },
+            {
+              "id": "21",
+              "type": "taxon"
+            }
+          ]
+        },
+        "images": {
+          "data": []
+        },
+        "default_variant": {
+          "data": {
+            "id": "119",
+            "type": "variant"
+          }
+        }
+      }
+    },
+    {
+      "id": "4",
+      "type": "product",
+      "attributes": {
+        "name": "Slim Fit Shirt",
+        "description": "Qui officia odit sint itaque sapiente. Quia officia porro eveniet non quisquam nulla. Totam ea laborum veniam fuga corrupti itaque quibusdam repellat. Officia amet ratione distinctio corrupti hic.",
+        "available_on": "2026-11-26T13:57:49.936Z",
+        "slug": "slim-fit-shirt",
+        "meta_description": null,
+        "meta_keywords": null,
+        "updated_at": "2026-11-26T13:59:16.795Z",
+        "purchasable": true,
+        "in_stock": true,
+        "backorderable": true,
+        "available": true,
+        "currency": "USD",
+        "price": "19.99",
+        "display_price": "$19.99",
+        "compare_at_price": null,
+        "display_compare_at_price": null
+      },
+      "relationships": {
+        "variants": {
+          "data": [
+            {
+              "id": "120",
+              "type": "variant"
+            }
+          ]
+        },
+        "option_types": {
+          "data": [
+            {
+              "id": "1",
+              "type": "option_type"
+            },
+            {
+              "id": "3",
+              "type": "option_type"
+            }
+          ]
+        },
+        "product_properties": {
+          "data": [
+            {
+              "id": "153",
+              "type": "product_property"
+            },
+            {
+              "id": "154",
+              "type": "product_property"
+            },
+            {
+              "id": "155",
+              "type": "product_property"
+            },
+            {
+              "id": "156",
+              "type": "product_property"
+            },
+            {
+              "id": "157",
+              "type": "product_property"
+            },
+            {
+              "id": "158",
+              "type": "product_property"
+            },
+            {
+              "id": "159",
+              "type": "product_property"
+            },
+            {
+              "id": "160",
+              "type": "product_property"
+            }
+          ]
+        },
+        "taxons": {
+          "data": [
+            {
+              "id": "2",
+              "type": "taxon"
+            },
+            {
+              "id": "5",
+              "type": "taxon"
+            },
+            {
+              "id": "18",
+              "type": "taxon"
+            }
+          ]
+        },
+        "images": {
+          "data": []
+        },
+        "default_variant": {
+          "data": {
+            "id": "120",
+            "type": "variant"
+          }
+        }
+      }
+    }
+  ],
+  "included": [
+    {
+      "id": "12",
+      "type": "option_value",
+      "attributes": {
+        "name": "blue",
+        "presentation": "#0000FF",
+        "position": 12
+      },
+      "relationships": {
+        "option_type": {
+          "data": {
+            "id": "1",
+            "type": "option_type"
+          }
+        }
+      }
+    },
+    {
+      "id": "23",
+      "type": "option_value",
+      "attributes": {
+        "name": "xs",
+        "presentation": "XS",
+        "position": 1
+      },
+      "relationships": {
+        "option_type": {
+          "data": {
+            "id": "3",
+            "type": "option_type"
+          }
+        }
+      }
+    },
+    {
+      "id": "117",
+      "type": "variant",
+      "attributes": {
+        "sku": "Shirts_denimshirt_25.99_blue_xs",
+        "weight": "0.0",
+        "height": null,
+        "width": null,
+        "depth": null,
+        "is_master": false,
+        "options_text": "Color: blue, Size: XS",
+        "purchasable": true,
+        "in_stock": true,
+        "backorderable": true,
+        "currency": "USD",
+        "price": "25.99",
+        "display_price": "$25.99",
+        "compare_at_price": null,
+        "display_compare_at_price": null
+      },
+      "relationships": {
+        "product": {
+          "data": {
+            "id": "1",
+            "type": "product"
+          }
+        },
+        "images": {
+          "data": []
+        },
+        "option_values": {
+          "data": [
+            {
+              "id": "12",
+              "type": "option_value"
+            },
+            {
+              "id": "23",
+              "type": "option_value"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1",
+      "type": "option_type",
+      "attributes": {
+        "name": "color",
+        "presentation": "Color",
+        "position": 1
+      },
+      "relationships": {
+        "option_values": {
+          "data": [
+            {
+              "id": "1",
+              "type": "option_value"
+            },
+            {
+              "id": "2",
+              "type": "option_value"
+            },
+            {
+              "id": "3",
+              "type": "option_value"
+            },
+            {
+              "id": "4",
+              "type": "option_value"
+            },
+            {
+              "id": "5",
+              "type": "option_value"
+            },
+            {
+              "id": "6",
+              "type": "option_value"
+            },
+            {
+              "id": "7",
+              "type": "option_value"
+            },
+            {
+              "id": "8",
+              "type": "option_value"
+            },
+            {
+              "id": "9",
+              "type": "option_value"
+            },
+            {
+              "id": "10",
+              "type": "option_value"
+            },
+            {
+              "id": "11",
+              "type": "option_value"
+            },
+            {
+              "id": "12",
+              "type": "option_value"
+            },
+            {
+              "id": "13",
+              "type": "option_value"
+            },
+            {
+              "id": "14",
+              "type": "option_value"
+            },
+            {
+              "id": "15",
+              "type": "option_value"
+            },
+            {
+              "id": "16",
+              "type": "option_value"
+            },
+            {
+              "id": "17",
+              "type": "option_value"
+            },
+            {
+              "id": "18",
+              "type": "option_value"
+            },
+            {
+              "id": "19",
+              "type": "option_value"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "3",
+      "type": "option_type",
+      "attributes": {
+        "name": "size",
+        "presentation": "Size",
+        "position": 3
+      },
+      "relationships": {
+        "option_values": {
+          "data": [
+            {
+              "id": "23",
+              "type": "option_value"
+            },
+            {
+              "id": "24",
+              "type": "option_value"
+            },
+            {
+              "id": "25",
+              "type": "option_value"
+            },
+            {
+              "id": "26",
+              "type": "option_value"
+            },
+            {
+              "id": "27",
+              "type": "option_value"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "3",
+      "type": "option_value",
+      "attributes": {
+        "name": "red",
+        "presentation": "#FF0000",
+        "position": 3
+      },
+      "relationships": {
+        "option_type": {
+          "data": {
+            "id": "1",
+            "type": "option_type"
+          }
+        }
+      }
+    },
+    {
+      "id": "118",
+      "type": "variant",
+      "attributes": {
+        "sku": "Shirts_checkedshirt_43.99_red_xs",
+        "weight": "0.0",
+        "height": null,
+        "width": null,
+        "depth": null,
+        "is_master": false,
+        "options_text": "Color: red, Size: XS",
+        "purchasable": true,
+        "in_stock": true,
+        "backorderable": true,
+        "currency": "USD",
+        "price": "43.99",
+        "display_price": "$43.99",
+        "compare_at_price": null,
+        "display_compare_at_price": null
+      },
+      "relationships": {
+        "product": {
+          "data": {
+            "id": "2",
+            "type": "product"
+          }
+        },
+        "images": {
+          "data": []
+        },
+        "option_values": {
+          "data": [
+            {
+              "id": "3",
+              "type": "option_value"
+            },
+            {
+              "id": "23",
+              "type": "option_value"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "13",
+      "type": "option_value",
+      "attributes": {
+        "name": "dark_blue",
+        "presentation": "#00008b",
+        "position": 13
+      },
+      "relationships": {
+        "option_type": {
+          "data": {
+            "id": "1",
+            "type": "option_type"
+          }
+        }
+      }
+    },
+    {
+      "id": "119",
+      "type": "variant",
+      "attributes": {
+        "sku": "Shirts_coveredplacketshirt_51.99_dark_blue_xs",
+        "weight": "0.0",
+        "height": null,
+        "width": null,
+        "depth": null,
+        "is_master": false,
+        "options_text": "Color: dark_blue, Size: XS",
+        "purchasable": true,
+        "in_stock": true,
+        "backorderable": true,
+        "currency": "USD",
+        "price": "51.99",
+        "display_price": "$51.99",
+        "compare_at_price": null,
+        "display_compare_at_price": null
+      },
+      "relationships": {
+        "product": {
+          "data": {
+            "id": "3",
+            "type": "product"
+          }
+        },
+        "images": {
+          "data": []
+        },
+        "option_values": {
+          "data": [
+            {
+              "id": "13",
+              "type": "option_value"
+            },
+            {
+              "id": "23",
+              "type": "option_value"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "120",
+      "type": "variant",
+      "attributes": {
+        "sku": "Shirts_slimfitshirt_19.99_dark_blue_xs",
+        "weight": "0.0",
+        "height": null,
+        "width": null,
+        "depth": null,
+        "is_master": false,
+        "options_text": "Color: dark_blue, Size: XS",
+        "purchasable": true,
+        "in_stock": true,
+        "backorderable": true,
+        "currency": "USD",
+        "price": "19.99",
+        "display_price": "$19.99",
+        "compare_at_price": null,
+        "display_compare_at_price": null
+      },
+      "relationships": {
+        "product": {
+          "data": {
+            "id": "4",
+            "type": "product"
+          }
+        },
+        "images": {
+          "data": []
+        },
+        "option_values": {
+          "data": [
+            {
+              "id": "13",
+              "type": "option_value"
+            },
+            {
+              "id": "23",
+              "type": "option_value"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "meta": {
+    "count": 4,
+    "total_count": 116,
+    "total_pages": 29
+  },
+  "links": {
+    "self": "http://localhost:3042/api/v2/storefront/products?per_page=4&include=variants,variants.option_values,variants.images,option_types,images,default_variant",
+    "next": "http://localhost:3042/api/v2/storefront/products?include=variants%2Cvariants.option_values%2Cvariants.images%2Coption_types%2Cimages%2Cdefault_variant&page=2&per_page=4",
+    "prev": "http://localhost:3042/api/v2/storefront/products?include=variants%2Cvariants.option_values%2Cvariants.images%2Coption_types%2Cimages%2Cdefault_variant&page=1&per_page=4",
+    "last": "http://localhost:3042/api/v2/storefront/products?include=variants%2Cvariants.option_values%2Cvariants.images%2Coption_types%2Cimages%2Cdefault_variant&page=29&per_page=4",
+    "first": "http://localhost:3042/api/v2/storefront/products?include=variants%2Cvariants.option_values%2Cvariants.images%2Coption_types%2Cimages%2Cdefault_variant&page=1&per_page=4"
+  }
+}

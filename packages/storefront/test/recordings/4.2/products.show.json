@@ -1,0 +1,313 @@
+{
+  "data": {
+    "id": "1",
+    "type": "product",
+    "attributes": {
+      "name": "Denim Shirt",
+      "description": "Provident eos velit enim modi ipsa laborum. Doloribus officiis placeat rerum quam dolorem. Dignissimos accusantium recusandae a molestias molestiae ducimus suscipit enim.",
+      "available_on": "2026-11-26T13:57:49.632Z",
+      "slug": "denim-shirt",
+      "meta_description": null,
+      "meta_keywords": null,
+      "updated_at": "2026-11-26T13:58:30.223Z",
+      "purchasable": true,
+      "in_stock": true,
+      "backorderable": true,
+      "available": true,
+      "currency": "USD",
+      "price": "25.99",
+      "display_price": "$25.99",
+      "compare_at_price": null,
+      "display_compare_at_price": null
+    },
+    "relationships": {
+      "variants": {
+        "data": [
+          {
+            "id": "117",
+            "type": "variant"
+          }
+        ]
+      },
+      "option_types": {
+        "data": [
+          {
+            "id": "1",
+            "type": "option_type"
+          },
+          {
+            "id": "3",
+            "type": "option_type"
+          }
+        ]
+      },
+      "product_properties": {
+        "data": [
+          {
+            "id": "777",
+            "type": "product_property"
+          },
+          {
+            "id": "778",
+            "type": "product_property"
+          },
+          {
+            "id": "779",
+            "type": "product_property"
+          },
+          {
+            "id": "780",
+            "type": "product_property"
+          },
+          {
+            "id": "781",
+            "type": "product_property"
+          },
+          {
+            "id": "782",
+            "type": "product_property"
+          },
+          {
+            "id": "783",
+            "type": "product_property"
+          },
+          {
+            "id": "784",
+            "type": "product_property"
+          }
+        ]
+      },
+      "taxons": {
+        "data": [
+          {
+            "id": "2",
+            "type": "taxon"
+          },
+          {
+            "id": "5",
+            "type": "taxon"
+          },
+          {
+            "id": "19",
+            "type": "taxon"
+          }
+        ]
+      },
+      "images": {
+        "data": []
+      },
+      "default_variant": {
+        "data": {
+          "id": "117",
+          "type": "variant"
+        }
+      }
+    }
+  },
+  "included": [
+    {
+      "id": "12",
+      "type": "option_value",
+      "attributes": {
+        "name": "blue",
+        "presentation": "#0000FF",
+        "position": 12
+      },
+      "relationships": {
+        "option_type": {
+          "data": {
+            "id": "1",
+            "type": "option_type"
+          }
+        }
+      }
+    },
+    {
+      "id": "23",
+      "type": "option_value",
+      "attributes": {
+        "name": "xs",
+        "presentation": "XS",
+        "position": 1
+      },
+      "relationships": {
+        "option_type": {
+          "data": {
+            "id": "3",
+            "type": "option_type"
+          }
+        }
+      }
+    },
+    {
+      "id": "117",
+      "type": "variant",
+      "attributes": {
+        "sku": "Shirts_denimshirt_25.99_blue_xs",
+        "weight": "0.0",
+        "height": null,
+        "width": null,
+        "depth": null,
+        "is_master": false,
+        "options_text": "Color: blue, Size: XS",
+        "purchasable": true,
+        "in_stock": true,
+        "backorderable": true,
+        "currency": "USD",
+        "price": "25.99",
+        "display_price": "$25.99",
+        "compare_at_price": null,
+        "display_compare_at_price": null
+      },
+      "relationships": {
+        "product": {
+          "data": {
+            "id": "1",
+            "type": "product"
+          }
+        },
+        "images": {
+          "data": []
+        },
+        "option_values": {
+          "data": [
+            {
+              "id": "12",
+              "type": "option_value"
+            },
+            {
+              "id": "23",
+              "type": "option_value"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1",
+      "type": "option_type",
+      "attributes": {
+        "name": "color",
+        "presentation": "Color",
+        "position": 1
+      },
+      "relationships": {
+        "option_values": {
+          "data": [
+            {
+              "id": "1",
+              "type": "option_value"
+            },
+            {
+              "id": "2",
+              "type": "option_value"
+            },
+            {
+              "id": "3",
+              "type": "option_value"
+            },
+            {
+              "id": "4",
+              "type": "option_value"
+            },
+            {
+              "id": "5",
+              "type": "option_value"
+            },
+            {
+              "id": "6",
+              "type": "option_value"
+            },
+            {
+              "id": "7",
+              "type": "option_value"
+            },
+            {
+              "id": "8",
+              "type": "option_value"
+            },
+            {
+              "id": "9",
+              "type": "option_value"
+            },
+            {
+              "id": "10",
+              "type": "option_value"
+            },
+            {
+              "id": "11",
+              "type": "option_value"
+            },
+            {
+              "id": "12",
+              "type": "option_value"
+            },
+            {
+              "id": "13",
+              "type": "option_value"
+            },
+            {
+              "id": "14",
+              "type": "option_value"
+            },
+            {
+              "id": "15",
+              "type": "option_value"
+            },
+            {
+              "id": "16",
+              "type": "option_value"
+            },
+            {
+              "id": "17",
+              "type": "option_value"
+            },
+            {
+              "id": "18",
+              "type": "option_value"
+            },
+            {
+              "id": "19",
+              "type": "option_value"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "3",
+      "type": "option_type",
+      "attributes": {
+        "name": "size",
+        "presentation": "Size",
+        "position": 3
+      },
+      "relationships": {
+        "option_values": {
+          "data": [
+            {
+              "id": "23",
+              "type": "option_value"
+            },
+            {
+              "id": "24",
+              "type": "option_value"
+            },
+            {
+              "id": "25",
+              "type": "option_value"
+            },
+            {
+              "id": "26",
+              "type": "option_value"
+            },
+            {
+              "id": "27",
+              "type": "option_value"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

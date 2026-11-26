@@ -34,12 +34,12 @@ Apple Pay / Google Pay through Stripe, and App Store rules for digital goods.
 
 ## Packages (planned)
 
-| Package | What |
-| --- | --- |
-| `expo-spree` | Provider, hooks, Expo config plugin |
-| `@expo-spree/storefront` | Framework-free client with `storefront-v2` and `store-v3` adapters |
-| `@expo-spree/payments-stripe` | Stripe PaymentSheet, Apple Pay, Google Pay |
-| `apps/example` | Example Expo storefront |
+| Package                       | What                                                               |
+| ----------------------------- | ------------------------------------------------------------------ |
+| `expo-spree`                  | Provider, hooks, Expo config plugin                                |
+| `@expo-spree/storefront`      | Framework-free client with `storefront-v2` and `store-v3` adapters |
+| `@expo-spree/payments-stripe` | Stripe PaymentSheet, Apple Pay, Google Pay                         |
+| `apps/example`                | Example Expo storefront                                            |
 
 Shared models and the HTTP layer come from
 [spree-admin-native](https://github.com/1instinct/spree-admin-native)

@@ -1,0 +1,157 @@
+{
+  "data": {
+    "id": "32",
+    "type": "cart",
+    "attributes": {
+      "number": "R152936623",
+      "item_total": "25.99",
+      "total": "25.99",
+      "ship_total": "0.0",
+      "adjustment_total": "0.0",
+      "created_at": "2026-11-26T17:12:14.543Z",
+      "updated_at": "2026-11-26T17:12:14.613Z",
+      "completed_at": null,
+      "included_tax_total": "0.0",
+      "additional_tax_total": "0.0",
+      "display_additional_tax_total": "$0.00",
+      "display_included_tax_total": "$0.00",
+      "tax_total": "0.0",
+      "currency": "USD",
+      "state": "cart",
+      "token": "[REDACTED cart token]",
+      "email": null,
+      "display_item_total": "$25.99",
+      "display_ship_total": "$0.00",
+      "display_adjustment_total": "$0.00",
+      "display_tax_total": "$0.00",
+      "promo_total": "0.0",
+      "display_promo_total": "$0.00",
+      "item_count": 1,
+      "special_instructions": null,
+      "display_total": "$25.99",
+      "pre_tax_item_amount": "25.99",
+      "display_pre_tax_item_amount": "$25.99",
+      "pre_tax_total": "25.99",
+      "display_pre_tax_total": "$25.99",
+      "shipment_state": null,
+      "payment_state": null
+    },
+    "relationships": {
+      "line_items": {
+        "data": [
+          {
+            "id": "62",
+            "type": "line_item"
+          }
+        ]
+      },
+      "variants": {
+        "data": [
+          {
+            "id": "117",
+            "type": "variant"
+          }
+        ]
+      },
+      "promotions": {
+        "data": []
+      },
+      "payments": {
+        "data": []
+      },
+      "shipments": {
+        "data": []
+      },
+      "user": {
+        "data": null
+      },
+      "billing_address": {
+        "data": null
+      },
+      "shipping_address": {
+        "data": null
+      }
+    }
+  },
+  "included": [
+    {
+      "id": "62",
+      "type": "line_item",
+      "attributes": {
+        "name": "Denim Shirt",
+        "quantity": 1,
+        "price": "25.99",
+        "slug": "denim-shirt",
+        "options_text": "Color: blue, Size: XS",
+        "currency": "USD",
+        "display_price": "$25.99",
+        "total": "25.99",
+        "display_total": "$25.99",
+        "adjustment_total": "0.0",
+        "display_adjustment_total": "$0.00",
+        "additional_tax_total": "0.0",
+        "discounted_amount": "25.99",
+        "display_discounted_amount": "$25.99",
+        "display_additional_tax_total": "$0.00",
+        "promo_total": "0.0",
+        "display_promo_total": "$0.00",
+        "included_tax_total": "0.0",
+        "display_included_tax_total": "$0.00",
+        "pre_tax_amount": "25.99",
+        "display_pre_tax_amount": "$25.99"
+      },
+      "relationships": {
+        "variant": {
+          "data": {
+            "id": "117",
+            "type": "variant"
+          }
+        }
+      }
+    },
+    {
+      "id": "117",
+      "type": "variant",
+      "attributes": {
+        "sku": "Shirts_denimshirt_25.99_blue_xs",
+        "weight": "0.0",
+        "height": null,
+        "width": null,
+        "depth": null,
+        "is_master": false,
+        "options_text": "Color: blue, Size: XS",
+        "purchasable": true,
+        "in_stock": true,
+        "backorderable": true,
+        "currency": "USD",
+        "price": "25.99",
+        "display_price": "$25.99",
+        "compare_at_price": null,
+        "display_compare_at_price": null
+      },
+      "relationships": {
+        "product": {
+          "data": {
+            "id": "1",
+            "type": "product"
+          }
+        },
+        "images": {
+          "data": []
+        },
+        "option_values": {
+          "data": [
+            {
+              "id": "12",
+              "type": "option_value"
+            },
+            {
+              "id": "23",
+              "type": "option_value"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

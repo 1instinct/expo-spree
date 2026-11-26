@@ -1,0 +1,775 @@
+{
+  "data": [
+    {
+      "id": "20",
+      "type": "taxon",
+      "attributes": {
+        "name": "Trending",
+        "pretty_name": "Categories -> Trending",
+        "permalink": "trending",
+        "seo_title": "Trending",
+        "description": null,
+        "meta_title": null,
+        "meta_description": null,
+        "meta_keywords": null,
+        "left": 38,
+        "right": 39,
+        "position": 0,
+        "depth": 1,
+        "updated_at": "2026-11-26T13:59:21.556Z",
+        "is_root": false,
+        "is_child": true,
+        "is_leaf": true
+      },
+      "relationships": {
+        "parent": {
+          "data": {
+            "id": "1",
+            "type": "taxon"
+          }
+        },
+        "taxonomy": {
+          "data": {
+            "id": "1",
+            "type": "taxonomy"
+          }
+        },
+        "children": {
+          "data": []
+        },
+        "products": {
+          "data": [
+            {
+              "id": "105",
+              "type": "product"
+            },
+            {
+              "id": "71",
+              "type": "product"
+            },
+            {
+              "id": "28",
+              "type": "product"
+            },
+            {
+              "id": "65",
+              "type": "product"
+            },
+            {
+              "id": "14",
+              "type": "product"
+            },
+            {
+              "id": "100",
+              "type": "product"
+            },
+            {
+              "id": "2",
+              "type": "product"
+            },
+            {
+              "id": "55",
+              "type": "product"
+            },
+            {
+              "id": "76",
+              "type": "product"
+            },
+            {
+              "id": "90",
+              "type": "product"
+            },
+            {
+              "id": "88",
+              "type": "product"
+            },
+            {
+              "id": "20",
+              "type": "product"
+            },
+            {
+              "id": "60",
+              "type": "product"
+            },
+            {
+              "id": "66",
+              "type": "product"
+            },
+            {
+              "id": "51",
+              "type": "product"
+            },
+            {
+              "id": "64",
+              "type": "product"
+            },
+            {
+              "id": "78",
+              "type": "product"
+            },
+            {
+              "id": "69",
+              "type": "product"
+            },
+            {
+              "id": "102",
+              "type": "product"
+            },
+            {
+              "id": "19",
+              "type": "product"
+            },
+            {
+              "id": "12",
+              "type": "product"
+            },
+            {
+              "id": "112",
+              "type": "product"
+            },
+            {
+              "id": "33",
+              "type": "product"
+            },
+            {
+              "id": "15",
+              "type": "product"
+            },
+            {
+              "id": "101",
+              "type": "product"
+            },
+            {
+              "id": "47",
+              "type": "product"
+            },
+            {
+              "id": "84",
+              "type": "product"
+            },
+            {
+              "id": "63",
+              "type": "product"
+            },
+            {
+              "id": "37",
+              "type": "product"
+            },
+            {
+              "id": "92",
+              "type": "product"
+            }
+          ]
+        },
+        "image": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "21",
+      "type": "taxon",
+      "attributes": {
+        "name": "Streetstyle",
+        "pretty_name": "Categories -> Streetstyle",
+        "permalink": "streetstyle",
+        "seo_title": "Streetstyle",
+        "description": null,
+        "meta_title": null,
+        "meta_description": null,
+        "meta_keywords": null,
+        "left": 40,
+        "right": 41,
+        "position": 0,
+        "depth": 1,
+        "updated_at": "2026-11-26T13:59:22.346Z",
+        "is_root": false,
+        "is_child": true,
+        "is_leaf": true
+      },
+      "relationships": {
+        "parent": {
+          "data": {
+            "id": "1",
+            "type": "taxon"
+          }
+        },
+        "taxonomy": {
+          "data": {
+            "id": "1",
+            "type": "taxonomy"
+          }
+        },
+        "children": {
+          "data": []
+        },
+        "products": {
+          "data": [
+            {
+              "id": "104",
+              "type": "product"
+            },
+            {
+              "id": "3",
+              "type": "product"
+            },
+            {
+              "id": "45",
+              "type": "product"
+            },
+            {
+              "id": "28",
+              "type": "product"
+            },
+            {
+              "id": "19",
+              "type": "product"
+            },
+            {
+              "id": "92",
+              "type": "product"
+            },
+            {
+              "id": "109",
+              "type": "product"
+            },
+            {
+              "id": "110",
+              "type": "product"
+            },
+            {
+              "id": "47",
+              "type": "product"
+            },
+            {
+              "id": "22",
+              "type": "product"
+            },
+            {
+              "id": "53",
+              "type": "product"
+            },
+            {
+              "id": "111",
+              "type": "product"
+            },
+            {
+              "id": "100",
+              "type": "product"
+            },
+            {
+              "id": "61",
+              "type": "product"
+            },
+            {
+              "id": "78",
+              "type": "product"
+            },
+            {
+              "id": "40",
+              "type": "product"
+            },
+            {
+              "id": "95",
+              "type": "product"
+            },
+            {
+              "id": "42",
+              "type": "product"
+            },
+            {
+              "id": "90",
+              "type": "product"
+            },
+            {
+              "id": "79",
+              "type": "product"
+            },
+            {
+              "id": "39",
+              "type": "product"
+            },
+            {
+              "id": "80",
+              "type": "product"
+            },
+            {
+              "id": "83",
+              "type": "product"
+            },
+            {
+              "id": "20",
+              "type": "product"
+            },
+            {
+              "id": "26",
+              "type": "product"
+            },
+            {
+              "id": "69",
+              "type": "product"
+            },
+            {
+              "id": "5",
+              "type": "product"
+            },
+            {
+              "id": "37",
+              "type": "product"
+            },
+            {
+              "id": "50",
+              "type": "product"
+            },
+            {
+              "id": "54",
+              "type": "product"
+            }
+          ]
+        },
+        "image": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "18",
+      "type": "taxon",
+      "attributes": {
+        "name": "New",
+        "pretty_name": "Categories -> New",
+        "permalink": "newest",
+        "seo_title": "New",
+        "description": null,
+        "meta_title": null,
+        "meta_description": null,
+        "meta_keywords": null,
+        "left": 34,
+        "right": 35,
+        "position": 0,
+        "depth": 1,
+        "updated_at": "2026-11-26T13:59:22.346Z",
+        "is_root": false,
+        "is_child": true,
+        "is_leaf": true
+      },
+      "relationships": {
+        "parent": {
+          "data": {
+            "id": "1",
+            "type": "taxon"
+          }
+        },
+        "taxonomy": {
+          "data": {
+            "id": "1",
+            "type": "taxonomy"
+          }
+        },
+        "children": {
+          "data": []
+        },
+        "products": {
+          "data": [
+            {
+              "id": "45",
+              "type": "product"
+            },
+            {
+              "id": "27",
+              "type": "product"
+            },
+            {
+              "id": "107",
+              "type": "product"
+            },
+            {
+              "id": "93",
+              "type": "product"
+            },
+            {
+              "id": "70",
+              "type": "product"
+            },
+            {
+              "id": "111",
+              "type": "product"
+            },
+            {
+              "id": "25",
+              "type": "product"
+            },
+            {
+              "id": "30",
+              "type": "product"
+            },
+            {
+              "id": "59",
+              "type": "product"
+            },
+            {
+              "id": "74",
+              "type": "product"
+            },
+            {
+              "id": "68",
+              "type": "product"
+            },
+            {
+              "id": "94",
+              "type": "product"
+            },
+            {
+              "id": "12",
+              "type": "product"
+            },
+            {
+              "id": "21",
+              "type": "product"
+            },
+            {
+              "id": "31",
+              "type": "product"
+            },
+            {
+              "id": "112",
+              "type": "product"
+            },
+            {
+              "id": "46",
+              "type": "product"
+            },
+            {
+              "id": "39",
+              "type": "product"
+            },
+            {
+              "id": "78",
+              "type": "product"
+            },
+            {
+              "id": "75",
+              "type": "product"
+            },
+            {
+              "id": "4",
+              "type": "product"
+            },
+            {
+              "id": "35",
+              "type": "product"
+            },
+            {
+              "id": "54",
+              "type": "product"
+            },
+            {
+              "id": "90",
+              "type": "product"
+            },
+            {
+              "id": "73",
+              "type": "product"
+            },
+            {
+              "id": "67",
+              "type": "product"
+            },
+            {
+              "id": "37",
+              "type": "product"
+            },
+            {
+              "id": "33",
+              "type": "product"
+            },
+            {
+              "id": "79",
+              "type": "product"
+            },
+            {
+              "id": "16",
+              "type": "product"
+            }
+          ]
+        },
+        "image": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "22",
+      "type": "taxon",
+      "attributes": {
+        "name": "Summer Sale",
+        "pretty_name": "Categories -> Summer Sale",
+        "permalink": "summer-sale",
+        "seo_title": "Summer Sale",
+        "description": null,
+        "meta_title": null,
+        "meta_description": null,
+        "meta_keywords": null,
+        "left": 42,
+        "right": 43,
+        "position": 0,
+        "depth": 1,
+        "updated_at": "2026-11-26T13:59:17.368Z",
+        "is_root": false,
+        "is_child": true,
+        "is_leaf": true
+      },
+      "relationships": {
+        "parent": {
+          "data": {
+            "id": "1",
+            "type": "taxon"
+          }
+        },
+        "taxonomy": {
+          "data": {
+            "id": "1",
+            "type": "taxonomy"
+          }
+        },
+        "children": {
+          "data": []
+        },
+        "products": {
+          "data": [
+            {
+              "id": "108",
+              "type": "product"
+            },
+            {
+              "id": "114",
+              "type": "product"
+            },
+            {
+              "id": "102",
+              "type": "product"
+            },
+            {
+              "id": "10",
+              "type": "product"
+            },
+            {
+              "id": "68",
+              "type": "product"
+            },
+            {
+              "id": "71",
+              "type": "product"
+            },
+            {
+              "id": "39",
+              "type": "product"
+            },
+            {
+              "id": "48",
+              "type": "product"
+            },
+            {
+              "id": "77",
+              "type": "product"
+            },
+            {
+              "id": "109",
+              "type": "product"
+            },
+            {
+              "id": "42",
+              "type": "product"
+            },
+            {
+              "id": "73",
+              "type": "product"
+            },
+            {
+              "id": "82",
+              "type": "product"
+            },
+            {
+              "id": "56",
+              "type": "product"
+            },
+            {
+              "id": "116",
+              "type": "product"
+            },
+            {
+              "id": "55",
+              "type": "product"
+            },
+            {
+              "id": "30",
+              "type": "product"
+            },
+            {
+              "id": "29",
+              "type": "product"
+            },
+            {
+              "id": "76",
+              "type": "product"
+            },
+            {
+              "id": "97",
+              "type": "product"
+            },
+            {
+              "id": "23",
+              "type": "product"
+            },
+            {
+              "id": "107",
+              "type": "product"
+            },
+            {
+              "id": "70",
+              "type": "product"
+            },
+            {
+              "id": "100",
+              "type": "product"
+            },
+            {
+              "id": "2",
+              "type": "product"
+            },
+            {
+              "id": "74",
+              "type": "product"
+            },
+            {
+              "id": "95",
+              "type": "product"
+            },
+            {
+              "id": "11",
+              "type": "product"
+            },
+            {
+              "id": "15",
+              "type": "product"
+            },
+            {
+              "id": "9",
+              "type": "product"
+            }
+          ]
+        },
+        "image": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "24",
+      "type": "taxon",
+      "attributes": {
+        "name": "Summer 2021",
+        "pretty_name": "Categories -> New Collection -> Summer 2021",
+        "permalink": "new-collection/summer-2021",
+        "seo_title": "Summer 2021",
+        "description": null,
+        "meta_title": null,
+        "meta_description": null,
+        "meta_keywords": null,
+        "left": 45,
+        "right": 46,
+        "position": 0,
+        "depth": 2,
+        "updated_at": "2026-11-26T13:57:49.492Z",
+        "is_root": false,
+        "is_child": true,
+        "is_leaf": true
+      },
+      "relationships": {
+        "parent": {
+          "data": {
+            "id": "23",
+            "type": "taxon"
+          }
+        },
+        "taxonomy": {
+          "data": {
+            "id": "1",
+            "type": "taxonomy"
+          }
+        },
+        "children": {
+          "data": []
+        },
+        "products": {
+          "data": []
+        },
+        "image": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "23",
+      "type": "taxon",
+      "attributes": {
+        "name": "New Collection",
+        "pretty_name": "Categories -> New Collection",
+        "permalink": "new-collection",
+        "seo_title": "New Collection",
+        "description": null,
+        "meta_title": null,
+        "meta_description": null,
+        "meta_keywords": null,
+        "left": 44,
+        "right": 47,
+        "position": 0,
+        "depth": 1,
+        "updated_at": "2026-11-26T13:57:49.496Z",
+        "is_root": false,
+        "is_child": true,
+        "is_leaf": false
+      },
+      "relationships": {
+        "parent": {
+          "data": {
+            "id": "1",
+            "type": "taxon"
+          }
+        },
+        "taxonomy": {
+          "data": {
+            "id": "1",
+            "type": "taxonomy"
+          }
+        },
+        "children": {
+          "data": [
+            {
+              "id": "24",
+              "type": "taxon"
+            }
+          ]
+        },
+        "products": {
+          "data": []
+        },
+        "image": {
+          "data": null
+        }
+      }
+    }
+  ],
+  "meta": {
+    "count": 6,
+    "total_count": 26,
+    "total_pages": 5
+  },
+  "links": {
+    "self": "http://localhost:3042/api/v2/storefront/taxons?per_page=6",
+    "next": "http://localhost:3042/api/v2/storefront/taxons?page=2&per_page=6",
+    "prev": "http://localhost:3042/api/v2/storefront/taxons?page=1&per_page=6",
+    "last": "http://localhost:3042/api/v2/storefront/taxons?page=5&per_page=6",
+    "first": "http://localhost:3042/api/v2/storefront/taxons?page=1&per_page=6"
+  }
+}

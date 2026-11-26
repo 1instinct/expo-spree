@@ -114,6 +114,14 @@ describe('selection', () => {
     expect(next).toEqual({ [COLOR]: 'blue', [SIZE]: 'm' });
   });
 
+  it('never starts on a variant the store marks unpurchasable, even with untracked stock', () => {
+    const storefront = [
+      variant('s', [s], null, { purchasable: false }),
+      variant('m', [m], null, { purchasable: true }),
+    ];
+    expect(defaultSelection(storefront, buildOptionGroups(storefront, optionTypes))).toEqual({ [SIZE]: 'm' });
+  });
+
   it('handles master-only products', () => {
     const only = [variant('master', [], 2, { isMaster: true })];
     expect(buildOptionGroups(only)).toEqual([]);
