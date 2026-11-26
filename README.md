@@ -52,8 +52,8 @@ Shared models and the HTTP layer come from
 ## Releasing
 
 Run **Release to npm** (`.github/workflows/release.yml`) from the Actions tab, after
-spree-admin-native has published the `@instincts/spree-*` versions in `vendor/`. It needs the
-`NPM_TOKEN` secret and skips versions already on npm.
+spree-admin-native has published the `@instincts/spree-*` versions in `vendor/`. It publishes
+through npm trusted publishing (no stored token) and skips versions already on npm.
 
 ## Contributing
 
